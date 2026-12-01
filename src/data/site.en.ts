@@ -317,7 +317,7 @@ export const siteEn: SiteData = {
     text: "Home-style food, generous and made fresh. Monday to Saturday, at lunchtime.",
     creditPrefix: "Demo website created by",
     creditQuestion: "Want a website like this for your restaurant?",
-    creditCta: "Talk to me",
+    creditCta: "See my portfolio",
     creditMessage: "Hi! I saw the Tempero da Vila demo website and I'd like a website for my restaurant.",
   },
 

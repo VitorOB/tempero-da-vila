@@ -15,6 +15,7 @@ export const contact = {
   deliveryUrl: "", // link do restaurante no app de delivery, se houver (vazio = botão escondido)
   creatorName: "Vitor Otávio",
   creatorWhatsapp: "5531993628211",
+  creatorPortfolio: "https://portfolio.vitorotavio.workers.dev", // link do crédito no rodapé
 };
 
 /* ------------------------------------------------------------------ */
@@ -470,7 +471,7 @@ export const footer = {
   text: "Comida caseira, farta e feita na hora. De segunda a sábado, no almoço.",
   creditPrefix: "Site demonstrativo criado por",
   creditQuestion: "Quer um site assim para o seu restaurante?",
-  creditCta: "Fale comigo",
+  creditCta: "Veja meu portfólio",
   creditMessage:
     "Olá! Vi o site demonstrativo do Tempero da Vila e quero um site para o meu restaurante.",
 };

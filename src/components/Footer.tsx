@@ -1,6 +1,5 @@
-import { AtSign, Globe, MessageCircle } from "lucide-react";
+import { AtSign, Globe } from "lucide-react";
 import { useSite } from "../i18n/lang";
-import { waLink } from "../lib/whatsapp";
 import { Logo } from "./Logo";
 
 const socialIcons = [AtSign, Globe];
@@ -73,14 +72,13 @@ export function Footer() {
           <p>
             {footer.creditPrefix} {contact.creatorName || "[NOME]"} — {footer.creditQuestion}{" "}
             <a
-              href={waLink(footer.creditMessage, contact.creatorWhatsapp)}
+              href={contact.creatorPortfolio}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center gap-1.5 font-extrabold underline underline-offset-4 hover:no-underline"
             >
-              <MessageCircle aria-hidden="true" className="size-4" />
               {footer.creditCta}
-              <span className="sr-only"> {t.viaWhatsAppNewTab}</span>
+              <span className="sr-only"> {t.newTab}</span>
             </a>
           </p>
         </div>
