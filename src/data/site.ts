@@ -8,7 +8,7 @@
 /* ------------------------------------------------------------------ */
 
 export const contact = {
-  whatsappNumber: "", // 5531999999999 — preencher antes de publicar (só números, com DDI e DDD)
+  whatsappNumber: "5531993628211", // 5531999999999 — preencher antes de publicar (só números, com DDI e DDD)
   whatsappMessage: "Olá! Gostaria de fazer um pedido.",
   marmitexMessage:
     "Olá! Quero pedir uma marmitex. Tamanho: , prato: , endereço: ",
